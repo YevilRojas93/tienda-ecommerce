@@ -1,0 +1,121 @@
+.login-section {
+    min-height: 90vh;
+    background: var(--brand-dark);
+}
+
+.login-card {
+    max-width: 450px;
+    background: var(--brand-mid);
+    border: 1px solid var(--brand-border-soft);
+    padding: 3rem 2.5rem;
+    border-radius: 24px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+}
+
+.brand-logo-circle {
+    width: 64px;
+    height: 64px;
+    background: rgba(232, 197, 71, 0.1);
+    border: 1px solid var(--brand-border);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* ── FORMULARIO CUSTOM ──────────────────────────────── */
+.form-label-custom {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--brand-muted);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.input-group-custom {
+    
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    color: var(--brand-subtle);
+    pointer-events: none;
+    transition: color 0.3s;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 15px 12px 45px;
+    background: var(--brand-surface);
+    border: 1px solid var(--brand-border-soft);
+    border-radius: 12px;
+    color: var(--brand-text);
+    transition: all 0.3s;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--brand-accent);
+    background: var(--brand-mid);
+    box-shadow: 0 0 0 4px rgba(232, 197, 71, 0.05);
+}
+
+.form-input:focus+.input-icon,
+.input-group-custom:focus-within .input-icon {
+    color: var(--brand-accent);
+}
+
+/* ── ESTADOS DE ERROR ──────────────────────────────── */
+.input-error {
+    border-color: #ff4444 !important;
+}
+
+.error-text {
+    color: #ff4444;
+    font-size: 0.75rem;
+    margin-top: 5px;
+    display: block;
+}
+
+.api-error-box {
+    background: rgba(255, 68, 68, 0.1);
+    border: 1px solid rgba(255, 68, 68, 0.2);
+    color: #ff8a8a;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+}
+
+/* ── BOTÓN ─────────────────────────────────────────── */
+.btn-login-submit {
+    background: var(--brand-accent);
+    color: var(--brand-dark);
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-login-submit:hover:not(:disabled) {
+    background: var(--brand-accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(232, 197, 71, 0.2);
+}
+
+.btn-login-submit:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}

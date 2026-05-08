@@ -1,0 +1,58 @@
+.admin-wrapper {
+    min-height: 100vh;
+    display: flex;
+
+
+    .sidebar-admin {
+        min-width: 250px;
+        max-width: 250px;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background: #1e293b;
+        /* Un azul oscuro más moderno */
+        color: white;
+        transition: all 0.3s;
+    }
+
+    .sidebar-admin ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .sidebar-link {
+        display: flex;
+        align-items: center;
+        padding: 12px 20px;
+        color: #94a3b8;
+        text-decoration: none;
+        transition: 0.2s;
+        cursor: pointer;
+        border-radius: 8px;
+        margin: 5px 10px;
+    }
+
+    .sidebar-link:hover,
+    .sidebar-link.active {
+        background: #334155;
+        color: #38bdf8;
+        /* Azul brillante */
+    }
+
+    .sidebar-link i {
+        margin-right: 12px;
+        font-size: 1.1rem;
+    }
+
+    .main-content {
+        background-color: #f8fafc;
+        flex-grow: 1;
+    }
+
+    .card-custom {
+        border: none;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        border-radius: 12px;
+    }
+}

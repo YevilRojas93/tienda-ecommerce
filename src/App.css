@@ -1,0 +1,25 @@
+.cabecera-principal{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 1px 0px 0px #00000018;
+  .img-logo{
+    max-width: 120px;
+  }
+
+  .nav-list{
+    display: flex;
+    list-style: none;
+    .nav-item{
+      margin-right: 1rem;
+      .nav-link{
+        text-decoration: none;
+        color:darkcyan;
+      }
+    }
+  }
+  
+}

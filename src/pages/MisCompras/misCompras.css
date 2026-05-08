@@ -1,0 +1,143 @@
+.seccion-mis-compras {
+    background-color: var(--brand-dark);
+    min-height: 100vh;
+}
+
+.text-accent { color: var(--brand-accent) !important; }
+
+/* ── BOTONES ────────────────────────────────────────── */
+.btn-exportar {
+    background: var(--brand-mid);
+    border: 1px solid var(--brand-border-soft);
+    color: var(--brand-text);
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.btn-exportar:hover {
+    border-color: var(--brand-accent);
+    color: var(--brand-accent);
+}
+
+.btn-action {
+    background: transparent;
+    border: none;
+    color: var(--brand-muted);
+    padding: 8px;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.btn-action:hover {
+    background: var(--brand-border-soft);
+    color: var(--brand-text);
+}
+
+/* ── TABLA CUSTOM ────────────────────────────────────── */
+.compras-wrapper {
+    background: var(--brand-surface);
+    border: 1px solid var(--brand-border-soft);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.table-custom {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table-custom thead th {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 18px 25px;
+    color: var(--brand-muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--brand-border-soft);
+}
+
+.table-custom tbody tr {
+    transition: background 0.2s;
+}
+
+.table-custom tbody tr:hover {
+    background: rgba(232, 197, 71, 0.02);
+}
+
+.table-custom tbody td {
+    padding: 20px 25px;
+    border-bottom: 1px solid var(--brand-border-soft);
+    vertical-align: middle;
+}
+
+.id-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--brand-mid);
+    border: 1px solid var(--brand-border-soft);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--brand-accent);
+}
+
+/* ── BADGES ─────────────────────────────────────────── */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-badge.delivered {
+    background: rgba(46, 204, 113, 0.1);
+    color: #2ecc71;
+}
+
+.status-badge .dot {
+    width: 6px;
+    height: 6px;
+    background: currentColor;
+    border-radius: 50%;
+    box-shadow: 0 0 8px currentColor;
+}
+
+/* ── DROPDOWN CUSTOM ────────────────────────────────── */
+.custom-dropdown {
+    background: var(--brand-mid) !important;
+    border: 1px solid var(--brand-border) !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
+    padding: 8px !important;
+}
+
+.custom-dropdown .dropdown-item {
+    color: var(--brand-text) !important;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px !important;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background: var(--brand-surface) !important;
+    color: var(--brand-accent) !important;
+}
+
+/* ── EMPTY STATE ───────────────────────────────────── */
+.empty-history {
+    background: var(--brand-mid);
+    border-radius: 20px;
+    margin: 20px;
+    border: 1px dashed var(--brand-border-soft);
+}

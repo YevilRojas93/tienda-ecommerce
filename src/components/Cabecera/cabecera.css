@@ -1,0 +1,178 @@
+
+
+/* ── Estructura principal ───────────────────────── */
+.cabecera-principal {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--brand-dark);
+  border-bottom: 1px solid var(--brand-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: var(--header-h);
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ── Logo ───────────────────────────────────────── */
+.img-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* ── Nav ────────────────────────────────────────── */
+.nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: var(--brand-muted);
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px 13px;
+  border-radius: 7px;
+  transition: color 0.2s, background 0.2s;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: var(--brand-text);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.nav-link.active,
+.nav-link:focus-visible {
+  color: var(--brand-text);
+  outline: none;
+}
+
+/* ── Divider entre secciones nav ────────────────── */
+.nav-divider {
+  width: 1px;
+  height: 18px;
+  background: var(--brand-border);
+  margin: 0 6px;
+}
+
+/* ── Dropdown usuario ───────────────────────────── */
+.dropdown-toggle.nav-link::after {
+  border-top-color: var(--brand-muted);
+}
+
+.dropdown-menu {
+  background: var(--brand-mid) !important;
+  border: 1px solid var(--brand-border) !important;
+  border-radius: 10px !important;
+  padding: 6px !important;
+  min-width: 180px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4) !important;
+}
+
+.dropdown-menu .nav-link {
+  border-radius: 6px;
+  width: 100%;
+  padding: 7px 12px;
+}
+
+.dropdown-menu .nav-link:hover {
+  background: rgba(232, 197, 71, 0.1);
+  color: var(--brand-accent);
+}
+
+/* ── Botones autenticación (visitante) ──────────── */
+.btn-auth-ghost {
+  font-size: 13px;
+  color: var(--brand-muted);
+  background: none;
+  border: 1px solid var(--brand-border);
+  border-radius: 8px;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+  font-family: 'DM Sans', sans-serif;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-auth-ghost:hover {
+  color: var(--brand-text);
+  border-color: rgba(232, 197, 71, 0.4);
+}
+
+.btn-auth-primary {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--brand-dark);
+  background: var(--brand-accent);
+  border: none;
+  border-radius: 8px;
+  padding: 7px 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: 'DM Sans', sans-serif;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-auth-primary:hover {
+  background: var(--brand-accent-hover);
+  color: var(--brand-dark);
+}
+
+/* ── Botón carrito ──────────────────────────────── */
+.btn-carrito {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: 1px solid var(--brand-border);
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-muted);
+  font-size: 18px;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+  margin-left: 4px;
+}
+
+.btn-carrito:hover {
+  color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  background: rgba(232, 197, 71, 0.07);
+}
+
+.btn-carrito .badge-carrito {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 17px;
+  height: 17px;
+  background: var(--brand-accent);
+  color: var(--brand-dark);
+  font-size: 9px;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

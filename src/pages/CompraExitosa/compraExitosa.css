@@ -1,0 +1,123 @@
+.success-page {
+    min-height: 80vh;
+    background-color: var(--brand-dark);
+}
+
+.success-card {
+    max-width: 550px;
+    background: var(--brand-surface);
+    border: 1px solid var(--brand-border-soft);
+    padding: 3rem 2rem;
+    border-radius: 24px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Icono de éxito con pulso */
+.success-icon-wrapper {
+    margin-bottom: 1.5rem;
+}
+
+.icon-check {
+    font-size: 80px;
+    color: #2ecc71;
+    /* Un verde vibrante pero elegante */
+    filter: drop-shadow(0 0 15px rgba(46, 204, 113, 0.3));
+}
+
+.success-title {
+    color: var(--brand-text);
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.order-number {
+    color: var(--brand-accent);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+}
+
+.success-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--brand-border), transparent);
+    margin: 2rem 0;
+}
+
+.success-text {
+    color: var(--brand-muted);
+    line-height: 1.6;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+/* Caja de información de email */
+.email-info-box {
+    background: var(--brand-mid);
+    border: 1px solid var(--brand-border-soft);
+    padding: 1rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+    color: var(--brand-text);
+    font-size: 0.95rem;
+}
+
+/* Botones */
+.btn-success-primary {
+    background: var(--brand-accent);
+    color: var(--brand-dark);
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-success-primary:hover {
+    background: var(--brand-accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(232, 197, 71, 0.2);
+    color: var(--brand-dark);
+}
+
+.btn-success-secondary {
+    background: transparent;
+    color: var(--brand-muted);
+    padding: 12px;
+    border: 1px solid var(--brand-subtle);
+    border-radius: 12px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-success-secondary:hover {
+    color: var(--brand-text);
+    border-color: var(--brand-text);
+}
